@@ -1,0 +1,570 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-27T19:49:21-0700",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/a2a5995c-0606-5fdc-8c5f-4c10e00a213c",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [hdr_1x8]",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 0.3048
+                            },
+                            "uuid": "621add2f-524a-5cf1-a5c3-aabecb125b85"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [hdr_1x8]",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 0.6858
+                            },
+                            "uuid": "91bb9d01-5aa8-5034-bdd3-ecaf776b6450"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R1 [res]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 0.2286
+                            },
+                            "uuid": "6e03fcbe-a32e-57dc-92bb-8371dd9ef772"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R2 [res]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 0.3556
+                            },
+                            "uuid": "c85bf386-ea02-5713-a4be-e588b39d3338"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [cap]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 0.4826
+                            },
+                            "uuid": "78af402b-3103-54e4-830a-35db6701b4d6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [cap]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 0.6096
+                            },
+                            "uuid": "467573e3-f67f-5b9c-8014-1018ba0b4b94"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [hdr_1x8]",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.0668
+                            },
+                            "uuid": "0fbca8a6-28ff-5d30-89fe-a1fda719a0f0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol C3 [cap]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 0.7366
+                            },
+                            "uuid": "1052ab46-a509-5623-b913-466f5a7b1758"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R17 [res]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 0.9906
+                            },
+                            "uuid": "67d3c7be-b319-54b8-b629-725f26180fe5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R3 [res]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 0.2286
+                            },
+                            "uuid": "0ea29bbd-b3e8-5666-97fd-0416b148e754"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol LED1 [led]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 1.1049
+                            },
+                            "uuid": "decc45d5-f7e9-5e59-9eae-cb281a573428"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R4 [res]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 0.3556
+                            },
+                            "uuid": "2113f80f-898a-50ac-94ef-e2f07c2fcf0a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R5 [res]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 0.4826
+                            },
+                            "uuid": "201a3752-95a3-5a7b-83ed-ae35bfd76e69"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R18 [res]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 1.2192
+                            },
+                            "uuid": "59f6d231-f6ca-5a28-9c8a-07a367d2e665"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R6 [res]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 0.6096
+                            },
+                            "uuid": "fe096590-fe7d-5a15-b80a-06be961f7b13"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R7 [res]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 0.7366
+                            },
+                            "uuid": "94bccf4a-2b36-5991-9f8d-98f6e3074fa7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol LED2 [led]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 1.3335
+                            },
+                            "uuid": "ba480cd2-16d1-5a57-af4e-3eedc8bbe691"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R16 [res]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 0.9906
+                            },
+                            "uuid": "e9150ad6-08e3-53ae-b39a-c7d200227496"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol TH1 [res]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.1176
+                            },
+                            "uuid": "e55bf5f9-8ccb-5cab-9e02-ba625c112722"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol C8 [cap]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.2446
+                            },
+                            "uuid": "edaf8d1d-9f7a-526a-9621-17b1495d263a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol SW1 [sw]",
+                            "pos": {
+                                "x": 1.905,
+                                "y": 0.5334
+                            },
+                            "uuid": "65d5b348-b808-5bac-b81b-9411c127ba47"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [tvs_4ch]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 0.2794
+                            },
+                            "uuid": "421b782c-c785-5f68-a55e-cf627d9c69c0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R9 [res]",
+                            "pos": {
+                                "x": 1.905,
+                                "y": 0.635
+                            },
+                            "uuid": "c0f94a22-0bd3-590d-b9d5-b52e92b9d9d5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol SW2 [sw]",
+                            "pos": {
+                                "x": 1.905,
+                                "y": 0.762
+                            },
+                            "uuid": "fe735544-8f26-5406-8758-ab811383c910"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R11 [res]",
+                            "pos": {
+                                "x": 1.905,
+                                "y": 0.8636
+                            },
+                            "uuid": "125c3138-923d-5b31-b440-3e4687d59c66"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol SW3 [sw]",
+                            "pos": {
+                                "x": 1.905,
+                                "y": 0.9906
+                            },
+                            "uuid": "1015463f-8c54-58cf-8519-52b601834c73"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R13 [res]",
+                            "pos": {
+                                "x": 1.905,
+                                "y": 1.0922
+                            },
+                            "uuid": "236d5b04-6d2d-5de5-bb61-810a0d185c84"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol SW4 [sw]",
+                            "pos": {
+                                "x": 1.905,
+                                "y": 1.2192
+                            },
+                            "uuid": "20ca2640-9950-577c-9b4f-e8ade1a86c82"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R15 [res]",
+                            "pos": {
+                                "x": 1.905,
+                                "y": 1.3208
+                            },
+                            "uuid": "54d3b113-91ec-5bdb-b72f-b3877be8d668"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R8 [res]",
+                            "pos": {
+                                "x": 2.413,
+                                "y": 0.5334
+                            },
+                            "uuid": "76bfedbb-0251-5d48-8f35-d21ff8c6b74b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol C4 [cap]",
+                            "pos": {
+                                "x": 2.413,
+                                "y": 0.635
+                            },
+                            "uuid": "2b290405-8f23-5414-a4a8-27e6b01c63cb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R10 [res]",
+                            "pos": {
+                                "x": 2.413,
+                                "y": 0.762
+                            },
+                            "uuid": "2326fcde-e40f-544a-bf8b-de1a46dbf160"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol C5 [cap]",
+                            "pos": {
+                                "x": 2.413,
+                                "y": 0.8636
+                            },
+                            "uuid": "729abc8e-f270-5129-be03-9fd2f1b62eff"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R12 [res]",
+                            "pos": {
+                                "x": 2.413,
+                                "y": 0.9906
+                            },
+                            "uuid": "61d2866b-8922-5351-9b29-6002c83717db"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol C6 [cap]",
+                            "pos": {
+                                "x": 2.413,
+                                "y": 1.0922
+                            },
+                            "uuid": "964dcf53-e521-5ab1-82f1-c5050407c61a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol R14 [res]",
+                            "pos": {
+                                "x": 2.413,
+                                "y": 1.2192
+                            },
+                            "uuid": "efe92529-33f0-5e6f-acd1-79a11021eab6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'clk'",
+                    "items": [
+                        {
+                            "description": "Symbol C7 [cap]",
+                            "pos": {
+                                "x": 2.413,
+                                "y": 1.3208
+                            },
+                            "uuid": "7a77be7c-6c41-501f-83c2-7c6f8033ca80"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "esp32_s2_mini_nv3007_clock.kicad_sch"
+}

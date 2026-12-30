@@ -1,0 +1,45 @@
+(version 1)
+
+# OSH Park - 2-Layer Prototype Service (oshpark_2layer)
+# Source: https://docs.oshpark.com/services/two-layer/
+
+(rule "oshpark_2layer: min track width"
+  (constraint track_width (min 0.1524mm))
+)
+
+(rule "oshpark_2layer: min copper clearance"
+  (constraint clearance (min 0.1524mm))
+)
+
+(rule "oshpark_2layer: min via diameter"
+  (constraint via_diameter (min 0.5080mm))
+)
+
+(rule "oshpark_2layer: min drill size"
+  (constraint hole_size (min 0.2540mm))
+)
+
+(rule "oshpark_2layer: min annular ring"
+  (constraint annular_width (min 0.1270mm))
+)
+
+(rule "oshpark_2layer: copper to board edge clearance"
+  (constraint edge_clearance (min 0.3810mm))
+)
+
+(rule "oshpark_2layer: min hole-to-hole clearance"
+  (constraint hole_to_hole (min 0.1270mm))
+)
+
+(rule "oshpark_2layer: min hole-to-copper clearance"
+  (constraint hole_clearance (min 0.2540mm))
+)
+
+(rule "oshpark_2layer: disallow blind/buried vias"
+  (constraint disallow blind_via)
+  (constraint disallow buried_via)
+)
+
+(rule "oshpark_2layer: disallow microvias"
+  (constraint disallow micro_via)
+)

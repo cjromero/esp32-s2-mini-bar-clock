@@ -1,0 +1,15 @@
+Designators,Value,Package,MPN,DigiKey_PN,Quantity,Description
+"C1,C3,C8,C4,C5,C6,C7",100nF,0805_HandSolder,CL21B104KBCNNNC,1276-1003-1-ND,7,TFT_VCC 100nF HF decoupling
+C2,10uF,0805_HandSolder,GRM21BR61E106KA73L,490-5523-1-ND,1,TFT_VCC 10uF 25V X5R bulk decoupling (reused from Dec 7 spares)
+J1,S2_MINI_RIGHT,PinHeader_1x08_2.54mm,61300811121,S2_BUNDLED,1,1x8 2.54mm male header (bundled w/ S2 Mini) top horizontal row
+J2,S2_MINI_LEFT,PinHeader_1x08_2.54mm,61300811121,S2_BUNDLED,1,1x8 2.54mm male header (bundled w/ S2 Mini) bottom horizontal row
+J3,NV3007_SPI,PinSocket_1x08_8.5mm,PPPC081LFBN-RC,S7041-ND,1,1x8 2.54mm 8.5mm female socket on FRONT left edge for 2.79in NV3007 LCD
+LED1,GREEN,0805_HandSolder,LTST-C170KGKT,160-1414-1-ND,1,"Green 0805 LED: USB-C VBUS +5V active (1=K/left, 2=A/right)"
+LED2,BLUE,0805_HandSolder,LTST-C170TBKT,160-1579-1-ND,1,"Blue 0805 LED: S2 Mini 3.3V LDO alive (1=K/left, 2=A/right)"
+R1,0,0805_HandSolder,RC0805JR-070RL,311-0.0ARCT-ND,1,TFT_VCC selector: 0R populated for 5V VBUS (default)
+"R17,R18,R9,R11,R13,R15",1k,0805_HandSolder,RC0805FR-071KL,311-1.00KCRCT-ND,6,LED1 (5V VBUS) current limiter (~2.6mA)
+"R3,R5,R4,R16,R8,R10,R12,R14",10k,0805_HandSolder,RC0805FR-0710KL,311-10.0KCRCT-ND,8,TFT_CS pull-up (10k)
+"R7,R6",33,0805_HandSolder,RC0805FR-0733RL,311-33.0CRCT-ND,2,SPI_MOSI 33R source damping (4.86mm from J2.6 GPIO11)
+"SW1,SW2,SW3,SW4",PTS645VM58,THT_RA_PTS645_5.85mm,PTS645VM58-2 LFS,CKN10921-ND,4,C&K 4-leg THT right-angle tactile switch 160gf 5.85mm stem (BTN1 -> GPIO16)
+TH1,10k_NTC,0805_HandSolder,NCP21XV103J03RA,490-2456-1-ND,1,Murata 10k NTC thermistor (B25/50=3900K) 0805 onboard temp sensor on GPIO5
+U1,USBLC6-4SC6,SOT-23-6_HandSolder,USBLC6-4SC6,497-4492-1-ND,1,4-ch ESD TVS diode array on SW1-SW4 (pin-for-pin drop-in for SRV05-4)
